@@ -1,9 +1,13 @@
 import Image from "next/image";
+import { ThemeToggle } from "@/components/ui/themeToggle";
 
 export default function Home() {
   return (
-    <h1>heollo
+    <>
+      <h1 className="text-3xl font-bold underline">heollo
 
-    </h1>
+      </h1>
+      <ThemeToggle />
+    </>
   );
 }
