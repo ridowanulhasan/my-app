@@ -3,7 +3,9 @@ import { ArrowLeft } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 
+
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
+
     return (
         <div className="relaive flex flex-col min-h-svh items-center justify-center">
             <Link href='/' className={buttonVariants({ variant: "outline", className: "absolute top-4 left-4" })}>
