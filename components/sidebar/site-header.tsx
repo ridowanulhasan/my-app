@@ -1,5 +1,6 @@
 import { Separator } from "@/components/ui/separator"
 import { SidebarTrigger } from "@/components/ui/sidebar"
+import { ThemeToggle } from "../ui/themeToggle"
 
 export function SiteHeader() {
   return (
@@ -10,7 +11,10 @@ export function SiteHeader() {
           orientation="vertical"
           className="mx-2 h-4 data-vertical:self-auto"
         />
-        <h1 className="text-base font-medium">Documents</h1>
+        <div className="flex items-center justify-between w-full">
+          <h1 className="text-base font-medium">Learning Management System</h1>
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   )

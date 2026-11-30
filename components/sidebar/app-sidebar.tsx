@@ -22,7 +22,7 @@ const data = {
   navMain: [
     {
       title: "Dashboard",
-      url: "/dashboard",
+      url: "/admin",
       icon: (
         <LayoutDashboardIcon
         />
@@ -30,7 +30,7 @@ const data = {
     },
     {
       title: "Courses",
-      url: "/courses",
+      url: "/admin/courses",
       icon: (
         <ListIcon
         />
