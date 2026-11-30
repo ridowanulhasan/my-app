@@ -86,7 +86,7 @@ export default function VerifyRequestForm() {
                 <CardDescription>
                     {email
                         ? `Enter the 6-digit code sent to ${email}`
-                        : "Check your inbox for a 6-digit verification OTP"}
+                        : "You didn't provide a email for verification. Please try again."}
                 </CardDescription>
             </CardHeader>
             <CardContent>
@@ -97,7 +97,7 @@ export default function VerifyRequestForm() {
                             value={otp}
                             onChange={setOtp}
                             disabled={isPending}
-                            containerClassName="gap-4"
+                            containerClassName="gap-2"
                         >
                             <InputOTPGroup>
                                 <InputOTPSlot index={0} />
