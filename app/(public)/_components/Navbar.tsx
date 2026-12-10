@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/ui/themeToggle";
 import { authClient } from "@/lib/auth-client";
 import { buttonVariants } from "@/components/ui/button";
 import { UserDropdown } from "./UserDropdown";
+import { Loader2Icon } from "lucide-react";
 
 const navigationItems = [
     { name: "Home", href: "/" },
@@ -43,27 +44,31 @@ export function Navbar() {
 
                         <ThemeToggle />
 
-                        {isPending ? null : session ? (
-                            <div className="flex items-center">
-                                <UserDropdown
-                                    email={session.user.email}
-                                    image={session.user.image || ""}
-                                    name={session.user.name}
-                                />
+                        {isPending ?
+                            <div className="pr-5">
+                                <Loader2Icon className="size-7 animate-spin" />
                             </div>
-                        ) : (
-                            <>
-                                <Link
-                                    href="/login"
-                                    className={buttonVariants({ variant: "secondary" })}
-                                >
-                                    Login
-                                </Link>
-                                <Link href="/login" className={buttonVariants()}>
-                                    Get Started
-                                </Link>
-                            </>
-                        )}
+                            : session ? (
+                                <div className="flex items-center">
+                                    <UserDropdown
+                                        email={session.user.email}
+                                        image={session.user.image || ""}
+                                        name={session.user.name}
+                                    />
+                                </div>
+                            ) : (
+                                <>
+                                    <Link
+                                        href="/login"
+                                        className={buttonVariants({ variant: "secondary" })}
+                                    >
+                                        Login
+                                    </Link>
+                                    <Link href="/login" className={buttonVariants()}>
+                                        Get Started
+                                    </Link>
+                                </>
+                            )}
                     </div>
                 </nav>
             </div>

@@ -3,6 +3,7 @@ import { prismaAdapter } from "better-auth/adapters/prisma";
 import { prisma } from "./db"; // your prisma client instance
 import { emailOTP } from "better-auth/plugins";
 import { resend } from "./resend";
+import { admin } from "better-auth/plugins"
 
 export const auth = betterAuth({
     database: prismaAdapter(prisma, {
@@ -30,7 +31,11 @@ export const auth = betterAuth({
             });
 
         }
-    })],
+    }),
+
+    admin()
+
+    ],
 
 
 

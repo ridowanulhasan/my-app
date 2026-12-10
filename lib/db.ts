@@ -1,6 +1,7 @@
 import { PrismaNeon } from "@prisma/adapter-neon";
 import { PrismaClient } from "./generated/prisma/client"; // Adjust path to match your schema's output
 
+
 const adapter = new PrismaNeon({
     connectionString: process.env.DATABASE_URL!,
 });
